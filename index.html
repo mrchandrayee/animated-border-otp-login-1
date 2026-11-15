@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2e">
+  <title>Animated Border OTP Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Animated Border OTP Login</h1>
+
+    <section class="border" aria-label="OTP verification">
+      <div class="card">
+        <h2>OTP Verification</h2>
+        <p class="subtitle">Enter the 6-digit verification code</p>
+
+        <form id="otpForm">
+          <div class="otp" id="otpInputs" aria-label="Six digit verification code">
+            <input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1" autofocus>
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5">
+            <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+          </div>
+
+          <button class="verify-button" id="verifyButton" type="submit">Verify OTP</button>
+          <p class="message" id="message" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="resend">
+          Didn't receive code? <a href="#" id="resendLink">Resend</a>
+        </div>
+      </div>
+    </section>
+
+    <p class="demo-note">Secure-looking OTP UI · Animated gradient border</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
